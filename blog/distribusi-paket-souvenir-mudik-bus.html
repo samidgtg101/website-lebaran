@@ -159,320 +159,369 @@
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://souvenirlebaran.web.id/" },
         { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://souvenirlebaran.web.id/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Cara Membagi Paket Souvenir Mudik Sesuai Rute dan Bus" }
+        { "@type": "ListItem", "position": 3, "name": "Distribusi Paket Souvenir Mudik Bus" }
       ]
     }
   ]
 }
-</script>
+  </script>
 </head>
 
-<body>
+<body class="bg-pattern">
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Header -->
   <header>
-    <nav class="navbar navbar-expand-lg lb-navbar fixed-top" aria-label="Navigasi utama">
+    <nav class="navbar navbar-expand-lg sticky-top navbar-lebaran">
       <div class="container">
-        <a class="navbar-brand" href="../index.html">
-          <img src="../assets/img/logo.webp" alt="Logo Souvenir Lebaran" width="38" height="38" class="rounded-2">
-          <span>Souvenir <em>Lebaran</em></span>
+        <a class="navbar-brand" href="../index.html" aria-label="Kembali ke Beranda Souvenir Lebaran">
+          <img src="../assets/img/logo.webp" alt="Logo Souvenir Lebaran" width="48" height="48"
+            class="navbar-brand-logo">
+          <span class="d-flex flex-column leading-none">
+            <span class="font-head fw-bold text-ink lh-1" style="font-size: 1.25rem;">Souvenir Lebaran</span>
+            <span class="fw-semibold text-muted lh-1" style="font-size: 0.65rem; letter-spacing: 1.5px;">HAMPERS &amp;
+              GIFT</span>
+          </span>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
-          aria-controls="mainNav" aria-expanded="false" aria-label="Buka menu navigasi">
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#menuOffcanvas" aria-label="Buka menu navigasi">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
-            <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
-            <li class="nav-item"><a class="nav-link" href="../paket.html">Paket</a></li>
-            <li class="nav-item"><a class="nav-link" href="../katalog.html">Katalog</a></li>
-            <li class="nav-item"><a class="nav-link" href="../souvenir-custom.html">Custom</a></li>
-            <li class="nav-item"><a class="nav-link" href="../corporate.html">Corporate</a></li>
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="../blog.html">Blog</a></li>
-            <li class="nav-item"><a class="nav-link" href="../faq.html">FAQ</a></li>
-            <li class="nav-item"><a class="nav-link" href="../kontak.html">Kontak</a></li>
-          </ul>
-          <a href="https://wa.me/6282131087971?text=Halo%20Souvenir%20Lebaran%2C%20saya%20ingin%20konsultasi%20distribusi%20paket%20souvenir%20mudik"
-            target="_blank" rel="noopener noreferrer" class="btn-lb-wa-nav">
-            Chat WhatsApp
-          </a>
+        <div class="offcanvas offcanvas-end offcanvas-lebaran" tabindex="-1" id="menuOffcanvas">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title font-head text-ink">Souvenir Lebaran</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup menu"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../tentang.html">Tentang</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="../paket.html" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Paket
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../paket/hemat.html"><span>🛍️</span> Paket Hemat</a></li>
+                  <li><a class="dropdown-item" href="../paket/reguler.html"><span>✨</span> Paket Reguler (Favorit)</a></li>
+                  <li><a class="dropdown-item" href="../paket/premium.html"><span>👑</span> Paket Premium VIP</a></li>
+                  <li><a class="dropdown-item" href="../paket/hampers-corporate.html"><span>🏢</span> Hampers Corporate</a></li>
+                  <li>
+                    <hr class="dropdown-divider my-1">
+                  </li>
+                  <li><a class="dropdown-item" href="../paket/custom.html"><span>🎨</span> Custom Request</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../portofolio.html">Portofolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../kontak.html">Kontak</a>
+              </li>
+              <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                <a class="btn btn-wa w-100" target="_blank" rel="noopener noreferrer"
+                  href="https://wa.me/6282131087971?text=Halo%20Souvenir%20Lebaran%2C%20saya%20ingin%20konsultasi%20distribusi%20paket%20souvenir%20mudik."
+                  data-wa-text="Halo Souvenir Lebaran, saya ingin konsultasi distribusi paket souvenir mudik.">
+                  Pesan via WA
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </nav>
   </header>
 
-  <main>
-    <div class="lb-breadcrumb-bar">
-      <div class="container">
-        <nav aria-label="breadcrumb">
-          <ol class="breadcrumb mb-0">
-            <li class="breadcrumb-item"><a href="../index.html">Beranda</a></li>
-            <li class="breadcrumb-item"><a href="../blog.html">Blog</a></li>
-            <li class="breadcrumb-item active" aria-current="page">Cara Membagi Paket Souvenir Mudik Sesuai Rute dan Bus</li>
-          </ol>
+  <main id="main-content" class="section-padding">
+    <div class="container">
+      <div class="lb-blog-container">
+        <!-- Breadcrumbs -->
+        <nav aria-label="Breadcrumb">
+          <ul class="lb-breadcrumb">
+            <li><a href="../index.html">Beranda</a></li>
+            <li class="separator">✦</li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li class="separator">✦</li>
+            <li class="active" aria-current="page">Distribusi Paket Souvenir Mudik</li>
+          </ul>
         </nav>
-      </div>
-    </div>
 
-    <article class="lb-article-section py-5">
-      <div class="container lb-blog-container">
+        <!-- Article Header -->
+        <header class="lb-article-header">
+          <div class="lb-badge lb-badge-mint mb-2">Logistik &amp; Distribusi</div>
+          <h1 class="display-6 fw-bold">Cara Membagi Paket Souvenir Mudik Sesuai Rute dan Bus</h1>
+          <p class="text-muted">Ketahui cara membagi paket souvenir mudik berdasarkan rute dan bus agar distribusi lebih teratur, tepat sasaran, dan mudah dikelola panitia.</p>
 
-        <header class="lb-article-header mb-4">
-          <div class="lb-badge-group mb-3">
-            <span class="lb-badge-cat">Logistik &amp; Distribusi</span>
-            <span class="lb-read-time">5 Menit Baca</span>
-          </div>
-          <h1 class="lb-article-title">Cara Membagi Paket Souvenir Mudik Sesuai Rute dan Bus</h1>
-          <p class="lb-article-lead">Ketahui cara membagi paket souvenir mudik berdasarkan rute dan bus agar distribusi lebih teratur, tepat sasaran, dan mudah dikelola panitia.</p>
-
-          <div class="lb-author-box mt-4">
-            <img src="../assets/img/dimas-aji-prasetyo.jpg" alt="Dimas Aji Prasetyo" width="44" height="44" class="rounded-circle object-fit-cover">
+          <!-- Byline Box (E-E-A-T) -->
+          <div class="lb-author-box">
+            <div class="lb-author-avatar">
+              <img src="../assets/img/dimas-aji-prasetyo.jpg" alt="Dimas Aji Prasetyo" width="56" height="56"
+                style="object-fit: cover; object-position: top center;">
+            </div>
             <div>
-              <div class="lb-author-name"><a href="../penulis.html" class="text-decoration-none text-dark">Dimas Aji Prasetyo</a></div>
-              <div class="lb-author-meta">Diperbarui <time datetime="2026-12-09">9 Desember 2026</time> &bull; Ditinjau oleh Tim Editorial Souvenir Lebaran</div>
+              <div class="fw-bold text-ink">Ditulis oleh <a href="../penulis.html"
+                  class="text-success text-decoration-none">Dimas Aji Prasetyo</a> &bull; Tim Editorial</div>
+              <small class="text-muted">Senior Content Writer &amp; Gift Consultant • Terbit: 9 Desember 2026</small>
             </div>
           </div>
         </header>
 
-        <figure class="lb-article-cover mb-4">
-          <img src="../assets/img/distribusi-paket-souvenir-mudik.jpg" alt="Panitia mudik perusahaan mengatur distribusi paket souvenir sesuai rute dan nomor bus" class="img-fluid rounded-4 w-100" loading="eager">
-          <figcaption class="lb-figcaption mt-2 text-center">Pengelompokan dan pelabelan paket souvenir mudik berdasarkan rute serta nomor bus sebelum keberangkatan.</figcaption>
-        </figure>
-
-        <section class="lb-short-answer p-4 rounded-4 mb-4" aria-label="Ringkasan jawaban">
-          <h2 class="h6 fw-bold text-uppercase mb-2" style="color: var(--lb-primary);">Jawaban Singkat</h2>
-          <p class="mb-0">Cara membagi paket souvenir mudik sesuai rute dan bus adalah dengan mendata peserta per tujuan, mengelompokkan dan menghitung jumlah paket berdasarkan nomor bus, memberi label rute dan nomor bus pada tiap kelompok paket, memisahkan area penyimpanan, serta menunjuk koordinator per bus untuk pengecekan akhir sebelum keberangkatan.</p>
-        </section>
-
-        <nav class="lb-toc p-4 rounded-4 mb-5" aria-label="Daftar isi artikel">
-          <h2 class="h6 fw-bold mb-3">Daftar Isi</h2>
-          <ol class="mb-0 ps-3">
-            <li><a href="#mengapa-perlu">Mengapa Pembagian Paket Souvenir Mudik Perlu Direncanakan?</a></li>
-            <li><a href="#kelompok-rute">Cara Mengelompokkan Paket Souvenir Berdasarkan Rute Perjalanan</a></li>
-            <li><a href="#langkah-nomor-bus">Langkah Menyiapkan Paket Souvenir Berdasarkan Nomor Bus</a></li>
-            <li><a href="#tabel-pembagian">Contoh Sistem Pembagian Paket Souvenir</a></li>
-            <li><a href="#pengemasan-banyak-bus">Bagaimana Mengatur Pengemasan Paket untuk Banyak Bus?</a></li>
-            <li><a href="#tips-distribusi">Tips Agar Distribusi Souvenir Tidak Menghambat Keberangkatan</a></li>
-            <li><a href="#peran-vendor">Peran Vendor dalam Menyiapkan Souvenir untuk Banyak Peserta</a></li>
-            <li><a href="#faq-artikel">Pertanyaan Umum</a></li>
-            <li><a href="#penutup">Penutup</a></li>
-          </ol>
-        </nav>
-
-        <div class="lb-article-body">
-          <section id="mengapa-perlu">
-            <h2>Mengapa Pembagian Paket Souvenir Mudik Perlu Direncanakan?</h2>
-            <p>Program mudik gratis perusahaan sering melibatkan banyak peserta dengan tujuan dan rute perjalanan berbeda. Jika jumlah peserta cukup besar, proses pembagian souvenir membutuhkan perencanaan agar seluruh paket diterima oleh orang yang tepat.</p>
-            <p>Tanpa sistem distribusi yang jelas, panitia dapat mengalami kesulitan saat membagikan paket. Risiko seperti paket tertukar, jumlah tidak sesuai, atau peserta belum menerima souvenir dapat terjadi.</p>
-            <p>Karena itu, perusahaan perlu mengatur pembagian berdasarkan data peserta, rute, dan bus yang digunakan.</p>
-            <p class="small text-muted">Untuk gambaran menyeluruh pengadaan program, baca juga <a href="panduan-souvenir-mudik-gratis-perusahaan.html" class="fw-semibold">Panduan Memilih Souvenir Mudik Gratis untuk Program Perusahaan</a>.</p>
-          </section>
-
-          <section id="kelompok-rute">
-            <h2>Cara Mengelompokkan Paket Souvenir Berdasarkan Rute Perjalanan</h2>
-            <p>Langkah pertama adalah mengumpulkan data peserta berdasarkan tujuan perjalanan. Kelompokkan peserta yang memiliki rute sama agar panitia lebih mudah melakukan pengemasan dan distribusi.</p>
-            <p>Contohnya, perusahaan dapat membuat kategori berdasarkan wilayah tujuan seperti:</p>
-            <ul>
-              <li>Rute Jakarta menuju Yogyakarta.</li>
-              <li>Rute Jakarta menuju Semarang.</li>
-              <li>Rute Jakarta menuju Surabaya.</li>
-              <li>Rute Jakarta menuju Solo.</li>
-            </ul>
-            <p>Pembagian tersebut hanya contoh pengelompokan. Perusahaan perlu menyesuaikannya dengan rute aktual program mudik.</p>
-            <p>Setelah rute ditentukan, catat jumlah peserta pada setiap kelompok. Data tersebut menjadi dasar untuk menghitung jumlah paket yang harus disiapkan.</p>
-          </section>
-
-          <section id="langkah-nomor-bus">
-            <h2>Langkah Menyiapkan Paket Souvenir Berdasarkan Nomor Bus</h2>
-            <p>Selain rute, nomor bus juga dapat digunakan sebagai acuan distribusi.</p>
-
-            <h3>1. Buat daftar peserta setiap bus</h3>
-            <p>Catat nama peserta, nomor identitas internal jika diperlukan, nomor bus, dan tujuan perjalanan. Batasi penggunaan data pribadi hanya untuk kebutuhan operasional.</p>
-
-            <h3>2. Hitung jumlah paket</h3>
-            <p>Sesuaikan jumlah paket dengan jumlah peserta pada setiap bus. Siapkan cadangan seperlunya berdasarkan kebijakan perusahaan.</p>
-
-            <h3>3. Beri label pada setiap kelompok paket</h3>
-            <p>Gunakan label yang mencantumkan rute dan nomor bus. Label dapat membantu panitia mengenali kelompok paket dengan cepat.</p>
-
-            <h3>4. Pisahkan paket berdasarkan tujuan</h3>
-            <p>Simpan paket untuk setiap bus pada area berbeda. Hindari mencampur seluruh paket dalam satu tempat tanpa penanda.</p>
-
-            <h3>5. Lakukan pengecekan sebelum keberangkatan</h3>
-            <p>Pastikan jumlah paket sesuai dengan daftar peserta. Tunjuk petugas yang bertanggung jawab untuk melakukan pemeriksaan akhir.</p>
-          </section>
-
-          <section id="tabel-pembagian">
-            <h2>Contoh Sistem Pembagian Paket Souvenir</h2>
-            <p>Perusahaan dapat menggunakan tabel sederhana untuk mengatur kebutuhan distribusi.</p>
-
-            <div class="table-responsive my-3">
-              <table class="table table-bordered table-sm small align-middle">
-                <thead class="table-light">
-                  <tr>
-                    <th scope="col">Rute</th>
-                    <th scope="col">Nomor Bus</th>
-                    <th scope="col" class="text-end">Jumlah Peserta</th>
-                    <th scope="col" class="text-end">Jumlah Paket</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Rute A</td>
-                    <td>Bus 1</td>
-                    <td class="text-end">40</td>
-                    <td class="text-end">40</td>
-                  </tr>
-                  <tr>
-                    <td>Rute A</td>
-                    <td>Bus 2</td>
-                    <td class="text-end">40</td>
-                    <td class="text-end">40</td>
-                  </tr>
-                  <tr>
-                    <td>Rute B</td>
-                    <td>Bus 3</td>
-                    <td class="text-end">35</td>
-                    <td class="text-end">35</td>
-                  </tr>
-                  <tr>
-                    <td>Rute C</td>
-                    <td>Bus 4</td>
-                    <td class="text-end">40</td>
-                    <td class="text-end">40</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <p>Angka pada tabel merupakan ilustrasi. Jumlah sebenarnya harus mengikuti data peserta yang telah dikonfirmasi.</p>
-            <p>Tabel tersebut dapat dikembangkan dengan menambahkan kolom status pengemasan, pemeriksaan, dan distribusi.</p>
-          </section>
-
-          <section id="pengemasan-banyak-bus">
-            <h2>Bagaimana Mengatur Pengemasan Paket untuk Banyak Bus?</h2>
-            <p>Pengemasan sebaiknya dilakukan berdasarkan kelompok rute atau nomor bus. Dengan sistem tersebut, panitia dapat menghindari pencampuran paket dari kelompok berbeda.</p>
-            <p>Gunakan kemasan yang memiliki label jelas. Jika setiap paket memiliki isi yang sama, proses pengemasan dapat dilakukan secara berurutan menggunakan daftar pemeriksaan.</p>
-            <p>Jika isi paket berbeda berdasarkan kategori peserta, berikan penanda khusus agar petugas tidak salah membagikan barang.</p>
-            <p>Pastikan seluruh produk sudah diperiksa sebelum dimasukkan ke kemasan. Produk yang mudah rusak perlu diberi perlindungan tambahan selama penyimpanan dan pengiriman.</p>
-          </section>
-
-          <section id="tips-distribusi">
-            <h2>Tips Agar Distribusi Souvenir Tidak Menghambat Keberangkatan</h2>
-            <p>Proses pembagian souvenir sebaiknya tidak dilakukan secara mendadak. Persiapkan paket sebelum hari keberangkatan agar panitia hanya perlu melakukan pemeriksaan dan pembagian.</p>
-            <p>Beberapa langkah yang dapat diterapkan yaitu:</p>
-            <ul>
-              <li>Menyelesaikan pengemasan sebelum hari keberangkatan.</li>
-              <li>Menyiapkan daftar peserta berdasarkan bus.</li>
-              <li>Menunjuk petugas distribusi pada setiap kelompok.</li>
-              <li>Memberi label yang mudah dibaca.</li>
-              <li>Menyimpan paket di lokasi yang telah ditentukan.</li>
-              <li>Menyediakan daftar pemeriksaan jumlah paket.</li>
-              <li>Menyiapkan prosedur untuk peserta yang belum hadir.</li>
-            </ul>
-            <p>Dengan pembagian tugas yang jelas, distribusi dapat berlangsung lebih tertib.</p>
-          </section>
-
-          <section id="peran-vendor">
-            <h2>Peran Vendor dalam Menyiapkan Souvenir untuk Banyak Peserta</h2>
-            <p>Vendor souvenir dapat membantu perusahaan menyiapkan produk, mencetak logo, mengemas barang, hingga mengatur pengiriman sesuai kebutuhan.</p>
-            <p>Jika perusahaan memiliki beberapa rute keberangkatan, sampaikan kebutuhan pengelompokan paket sejak awal. Informasikan jumlah peserta, jumlah bus, jenis produk, alamat pengiriman, dan tenggat waktu.</p>
-            <p>Pastikan vendor memahami sistem label yang akan digunakan. Jika paket dikirim ke beberapa titik, buat instruksi tertulis agar proses pengiriman lebih mudah dipantau.</p>
-          </section>
-
-          <section id="faq-artikel" class="mt-4">
-            <h2>Pertanyaan Umum Seputar Distribusi Paket Souvenir Mudik</h2>
-
-            <div class="mb-3">
-              <h3 class="h6 fw-bold">Bagaimana Jika Jumlah Peserta Berubah Menjelang Keberangkatan?</h3>
-              <p>Perusahaan perlu memperbarui daftar peserta dan menyesuaikan jumlah paket berdasarkan data terbaru. Siapkan prosedur untuk menangani penambahan atau pembatalan peserta agar tidak terjadi kekurangan maupun kelebihan paket yang tidak terkontrol.</p>
-            </div>
-
-            <div class="mb-3">
-              <h3 class="h6 fw-bold">Apakah Paket Souvenir Setiap Bus Harus Dibedakan?</h3>
-              <p>Tidak harus. Jika seluruh peserta menerima barang yang sama, perusahaan dapat menggunakan isi paket seragam. Perbedaan cukup dilakukan pada label rute atau nomor bus untuk memudahkan distribusi.</p>
-            </div>
-
-            <div class="mb-3">
-              <h3 class="h6 fw-bold">Siapa yang Bertanggung Jawab Membagikan Souvenir kepada Peserta?</h3>
-              <p>Perusahaan dapat menunjuk panitia atau koordinator pada setiap bus. Petugas tersebut bertugas memeriksa jumlah paket dan memastikan setiap peserta menerima souvenir sesuai daftar.</p>
-            </div>
-          </section>
-
-          <section id="penutup">
-            <h2>Penutup</h2>
-            <p>Pembagian paket souvenir mudik berdasarkan rute dan bus membantu perusahaan mengelola distribusi dengan lebih teratur. Sistem pengelompokan yang jelas dapat mengurangi risiko paket tertukar, kekurangan jumlah, dan keterlambatan pembagian.</p>
-            <p>Dengan pendataan peserta, pelabelan, pengemasan, serta koordinasi bersama vendor yang baik, proses distribusi souvenir dapat berjalan lebih efektif dan mendukung kelancaran program mudik gratis perusahaan.</p>
-          </section>
-
-          <div class="lb-silo-box p-4 rounded-4 bg-light border mt-4 mb-4">
-            <h3 class="h6 fw-bold mb-2">Baca Artikel Terkait Program Mudik Perusahaan</h3>
-            <ul class="mb-0 ps-3">
-              <li><a href="panduan-souvenir-mudik-gratis-perusahaan.html">Panduan Memilih Souvenir Mudik Gratis untuk Program Perusahaan (Pilar)</a></li>
-              <li><a href="ide-isi-paket-souvenir-mudik-bus.html">Ide Isi Paket Souvenir Mudik untuk Peserta Perjalanan Bus</a></li>
-              <li><a href="desain-logo-paket-souvenir-mudik.html">Cara Menyiapkan Desain Logo untuk Paket Souvenir Mudik</a></li>
-            </ul>
-          </div>
-
-          <div class="lb-article-cta-box p-4 p-md-5 rounded-4 text-center mt-5">
-            <h3 class="h4 fw-bold mb-2">Butuh Bantuan Pengadaan &amp; Packing Paket Souvenir Mudik?</h3>
-            <p class="mb-4 text-muted">Kami siap menyiapkan souvenir custom per kelompok bus beserta pelabelan rute untuk memperlancar program mudik gratis perusahaan Anda.</p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-              <a href="https://wa.me/6282131087971?text=Halo%20Souvenir%20Lebaran%2C%20saya%20ingin%20konsultasi%20distribusi%20paket%20souvenir%20mudik"
-                target="_blank" rel="noopener noreferrer" class="btn-lb-primary">Konsultasi via WhatsApp</a>
-              <a href="../corporate.html" class="btn btn-outline-success rounded-pill px-4 py-2 fw-semibold">Paket Corporate</a>
-            </div>
-          </div>
+        <!-- Blok Jawaban Singkat AEO -->
+        <div class="lb-short-answer">
+          <h3>Jawaban Singkat</h3>
+          <p>
+            Cara membagi <strong>paket souvenir mudik sesuai rute dan bus</strong> adalah dengan mendata peserta per tujuan, menghitung jumlah paket per nomor bus, memberi label rute dan nomor bus pada tiap kelompok kemasan, memisahkan area penyimpanan, serta menunjuk koordinator setiap bus untuk pengecekan akhir sebelum keberangkatan.
+          </p>
         </div>
+
+        <!-- Sticky Table of Contents -->
+        <aside class="lb-toc" aria-label="Daftar Isi">
+          <h4><span>📑</span> Daftar Isi Artikel</h4>
+          <ul>
+            <li><a href="#mengapa-perlu">1. Mengapa Pembagian Paket Souvenir Mudik Perlu Direncanakan?</a></li>
+            <li><a href="#kelompok-rute">2. Cara Mengelompokkan Paket Berdasarkan Rute Perjalanan</a></li>
+            <li><a href="#langkah-nomor-bus">3. Langkah Menyiapkan Paket Berdasarkan Nomor Bus</a></li>
+            <li><a href="#tabel-pembagian">4. Contoh Sistem Pembagian Paket Souvenir</a></li>
+            <li><a href="#pengemasan-banyak-bus">5. Mengatur Pengemasan &amp; Tips Kelancaran Distribusi</a></li>
+            <li><a href="#peran-vendor">6. Peran Vendor dalam Pengadaan Banyak Peserta</a></li>
+            <li><a href="#faq">7. Pertanyaan Seputar Distribusi Paket Souvenir Mudik</a></li>
+            <li><a href="#penutup">8. Penutup</a></li>
+          </ul>
+        </aside>
+
+        <!-- Article Body Content -->
+        <article class="lb-article-body">
+          <div class="my-4 text-center">
+            <img src="../assets/img/distribusi-paket-souvenir-mudik.jpg"
+              alt="Panitia mudik perusahaan mengatur distribusi paket souvenir sesuai rute dan nomor bus"
+              class="img-fluid rounded-4 shadow-sm w-100" style="max-width: 900px;">
+            <p class="small text-muted mt-2">Pengelompokan dan pelabelan paket souvenir mudik berdasarkan rute serta nomor bus sebelum keberangkatan.</p>
+          </div>
+
+          <h2 id="mengapa-perlu">Mengapa Pembagian Paket Souvenir Mudik Perlu Direncanakan?</h2>
+          <p>
+            Program mudik gratis perusahaan sering melibatkan banyak peserta dengan tujuan dan rute perjalanan berbeda. Tanpa sistem distribusi yang jelas, panitia dapat menghadapi risiko paket tertukar, jumlah tidak sesuai, atau peserta terlewat.
+          </p>
+          <p>
+            Karena itu, pembagian paket perlu diatur berdasarkan data peserta, rute, dan bus yang digunakan. Baca juga <a href="panduan-souvenir-mudik-gratis-perusahaan.html" class="text-success fw-semibold">panduan memilih souvenir mudik gratis untuk program perusahaan</a> sebagai acuan perencanaan pengadaan.
+          </p>
+
+          <h2 id="kelompok-rute">Cara Mengelompokkan Paket Souvenir Berdasarkan Rute Perjalanan</h2>
+          <p>Langkah pertama adalah mengumpulkan data peserta berdasarkan tujuan perjalanan, lalu mengelompokkan rute yang sama agar panitia lebih mudah mengemas dan mendistribusikan paket, misalnya:</p>
+          <ul>
+            <li>Rute Jakarta menuju Yogyakarta.</li>
+            <li>Rute Jakarta menuju Semarang.</li>
+            <li>Rute Jakarta menuju Surabaya.</li>
+            <li>Rute Jakarta menuju Solo.</li>
+          </ul>
+          <p>Pembagian di atas hanya ilustrasi; sesuaikan kategori dengan rute aktual program mudik perusahaan lalu catat jumlah peserta tiap kelompok sebagai dasar perhitungan paket.</p>
+
+          <h2 id="langkah-nomor-bus">Langkah Menyiapkan Paket Souvenir Berdasarkan Nomor Bus</h2>
+          <ol>
+            <li><strong>Buat daftar peserta setiap bus:</strong> Catat nama peserta, nomor identitas internal jika diperlukan, nomor bus, dan tujuan perjalanan (batasi data pribadi hanya untuk operasional).</li>
+            <li><strong>Hitung jumlah paket:</strong> Sesuaikan jumlah paket dengan peserta tiap bus dan siapkan cadangan seperlunya sesuai kebijakan perusahaan.</li>
+            <li><strong>Beri label pada setiap kelompok paket:</strong> Cantumkan rute dan nomor bus agar panitia cepat mengenali kelompok paket.</li>
+            <li><strong>Pisahkan paket berdasarkan tujuan:</strong> Simpan paket setiap bus pada area berbeda dan hindari mencampur tanpa penanda.</li>
+            <li><strong>Lakukan pengecekan sebelum keberangkatan:</strong> Tunjuk petugas untuk pemeriksaan akhir agar jumlah paket sesuai daftar peserta.</li>
+          </ol>
+
+          <h2 id="tabel-pembagian">Contoh Sistem Pembagian Paket Souvenir</h2>
+          <p>Perusahaan dapat menggunakan tabel sederhana berikut untuk mengatur kebutuhan distribusi:</p>
+          <div class="table-responsive my-3">
+            <table class="table table-bordered table-sm small align-middle">
+              <thead class="table-success">
+                <tr>
+                  <th scope="col">Rute</th>
+                  <th scope="col">Nomor Bus</th>
+                  <th scope="col" class="text-end">Jumlah Peserta</th>
+                  <th scope="col" class="text-end">Jumlah Paket</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Rute A</td>
+                  <td>Bus 1</td>
+                  <td class="text-end">40</td>
+                  <td class="text-end">40</td>
+                </tr>
+                <tr>
+                  <td>Rute A</td>
+                  <td>Bus 2</td>
+                  <td class="text-end">40</td>
+                  <td class="text-end">40</td>
+                </tr>
+                <tr>
+                  <td>Rute B</td>
+                  <td>Bus 3</td>
+                  <td class="text-end">35</td>
+                  <td class="text-end">35</td>
+                </tr>
+                <tr>
+                  <td>Rute C</td>
+                  <td>Bus 4</td>
+                  <td class="text-end">40</td>
+                  <td class="text-end">40</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Angka pada tabel merupakan ilustrasi; jumlah sebenarnya mengikuti data peserta terkonfirmasi dan dapat ditambah kolom status pengemasan, pemeriksaan, dan distribusi.</p>
+
+          <h2 id="pengemasan-banyak-bus">Bagaimana Mengatur Pengemasan Paket untuk Banyak Bus &amp; Tips Kelancaran Distribusi</h2>
+          <p>Lakukan pengemasan per kelompok rute atau nomor bus sebelum hari keberangkatan. Jika isi berbeda per kategori peserta, berikan penanda khusus dan beri perlindungan ekstra pada barang yang rentan rusak. Terapkan langkah berikut agar pembagian tidak menghambat keberangkatan:</p>
+          <ul>
+            <li>Menyelesaikan pengemasan sebelum hari keberangkatan.</li>
+            <li>Menyiapkan daftar peserta dan daftar pemeriksaan jumlah paket per bus.</li>
+            <li>Menunjuk petugas distribusi pada setiap kelompok bus.</li>
+            <li>Memberi label yang mudah dibaca dan menyimpan paket di titik yang ditentukan.</li>
+            <li>Menyiapkan prosedur khusus untuk peserta yang belum hadir.</li>
+          </ul>
+
+          <h2 id="peran-vendor">Peran Vendor dalam Menyiapkan Souvenir untuk Banyak Peserta</h2>
+          <p>
+            Vendor souvenir dapat membantu menyiapkan produk, mencetak logo, mengemas barang, hingga mengatur pengiriman multi-titik. Sampaikan jumlah peserta, jumlah bus, jenis produk, sistem label, alamat pengiriman, dan tenggat waktu sejak awal. Jika Anda juga membutuhkan contoh kombinasi isi paket yang ringkas untuk bus, lihat artikel <a href="ide-isi-paket-souvenir-mudik-bus.html" class="text-success fw-semibold">ide isi paket souvenir mudik untuk peserta perjalanan bus</a>.
+          </p>
+
+          <!-- CTA Box -->
+          <div class="lb-article-cta-box">
+            <h3 class="h4 fw-bold text-ink mb-2">Butuh Pengadaan &amp; Packing Paket Souvenir per Bus?</h3>
+            <p class="small text-muted mb-4">Tim Souvenir Lebaran siap membantu pengadaan massal lengkap dengan pengelompokan, pelabelan rute/bus, dan pengiriman ke titik keberangkatan.</p>
+            <a class="btn btn-wa px-4 py-2" target="_blank" rel="noopener noreferrer"
+              href="https://wa.me/6282131087971?text=Halo%20Souvenir%20Lebaran%2C%20saya%20ingin%20konsultasi%20distribusi%20paket%20souvenir%20mudik.">
+              Konsultasi Pengadaan via WhatsApp
+            </a>
+          </div>
+
+          <h2 id="faq">Pertanyaan Seputar Distribusi Paket Souvenir Mudik</h2>
+
+          <h3>Bagaimana jika jumlah peserta berubah menjelang keberangkatan?</h3>
+          <p>Perusahaan perlu memperbarui daftar peserta dan menyesuaikan jumlah paket berdasarkan data terbaru. Siapkan prosedur untuk menangani penambahan atau pembatalan peserta agar tidak terjadi kekurangan maupun kelebihan paket yang tidak terkontrol.</p>
+
+          <h3>Apakah paket souvenir setiap bus harus dibedakan?</h3>
+          <p>Tidak harus. Jika seluruh peserta menerima barang yang sama, perusahaan dapat menggunakan isi paket seragam. Perbedaan cukup dilakukan pada label rute atau nomor bus untuk memudahkan distribusi.</p>
+
+          <h3>Siapa yang bertanggung jawab membagikan souvenir kepada peserta?</h3>
+          <p>Perusahaan dapat menunjuk panitia atau koordinator pada setiap bus. Petugas tersebut bertugas memeriksa jumlah paket dan memastikan setiap peserta menerima souvenir sesuai daftar.</p>
+
+          <h2 id="penutup">Penutup</h2>
+          <p>
+            Pembagian paket souvenir mudik berdasarkan rute dan bus membantu perusahaan mengelola distribusi secara teratur serta mengurangi risiko paket tertukar atau keterlambatan. Dengan pendataan peserta, pelabelan jelas, pengemasan terpisah, serta koordinasi bersama vendor, program mudik gratis perusahaan dapat berjalan lancar.
+          </p>
+
+          <!-- Rujukan & Info Tambahan -->
+          <div class="p-3 bg-mint-50 rounded-3 border small text-muted mb-4 mt-5">
+            <strong>Sumber &amp; Referensi:</strong> Panduan manajemen logistik dan distribusi souvenir program mudik corporate — Ditinjau oleh Tim Editorial Souvenir Lebaran (9 Desember 2026).
+          </div>
+
+          <!-- Artikel Terkait (SILO) -->
+          <div class="border-top pt-4 mt-4">
+            <h4 class="h6 fw-bold mb-3">Artikel Terkait dalam Topik Program Mudik:</h4>
+            <ul class="list-unstyled d-flex flex-column gap-2 small">
+              <li><a href="panduan-souvenir-mudik-gratis-perusahaan.html" class="text-success text-decoration-none">&rarr; Panduan Memilih Souvenir Mudik Gratis untuk Program Perusahaan</a></li>
+              <li><a href="ide-isi-paket-souvenir-mudik-bus.html" class="text-success text-decoration-none">&rarr; Ide Isi Paket Souvenir Mudik untuk Peserta Perjalanan Bus</a></li>
+              <li><a href="desain-logo-paket-souvenir-mudik.html" class="text-success text-decoration-none">&rarr; Cara Menyiapkan Desain Logo untuk Paket Souvenir Mudik</a></li>
+            </ul>
+          </div>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 
-  <footer class="lb-footer pt-5 pb-4">
+  <footer class="lb-footer">
+    <div class="lb-footer-dome" aria-hidden="true">
+      <svg viewBox="0 0 1200 42" preserveAspectRatio="none">
+        <path d="M0,42 L0,20 Q150,0 300,20 Q450,42 600,10 Q750,0 900,20 Q1050,42 1200,20 L1200,42 Z" />
+      </svg>
+    </div>
     <div class="container">
-      <div class="row g-4 mb-4">
+      <div class="row g-4 justify-content-between">
         <div class="col-lg-4">
-          <a class="navbar-brand text-white mb-3 d-inline-flex align-items-center gap-2" href="../index.html">
-            <img src="../assets/img/logo.webp" alt="Logo Souvenir Lebaran" width="34" height="34" class="rounded-2">
-            <span>Souvenir <em>Lebaran</em></span>
-          </a>
-          <p class="small text-white-50 mb-0">Vendor hampers &amp; souvenir Lebaran custom untuk kebutuhan personal maupun pengadaan corporate di seluruh Indonesia.</p>
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="font-head fw-bold text-white fs-4">Souvenir Lebaran</span>
+          </div>
+          <p class="small text-light opacity-90 mb-3">
+            Penyedia souvenir dan hampers Lebaran terpercaya. Melayani pengiriman ke seluruh wilayah Indonesia dengan
+            kemasan rapi, elegan, dan amanah.
+          </p>
+          <div class="small text-light opacity-75">
+            <strong>NIB Usaha:</strong> 082131087971<br>
+            <strong>Workshop &amp; Gallery:</strong> Malang, Jawa Timur
+          </div>
         </div>
-        <div class="col-6 col-lg-2">
-          <h3 class="h6 text-white fw-bold mb-3">Navigasi</h3>
-          <ul class="list-unstyled small mb-0 d-grid gap-2">
-            <li><a href="../index.html" class="text-white-50 text-decoration-none">Beranda</a></li>
-            <li><a href="../paket.html" class="text-white-50 text-decoration-none">Paket</a></li>
-            <li><a href="../katalog.html" class="text-white-50 text-decoration-none">Katalog</a></li>
-            <li><a href="../blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Menu Navigasi</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="../tentang.html">Tentang Kami</a></li>
+            <li><a href="../paket.html">Katalog Paket</a></li>
+            <li><a href="../portofolio.html">Portofolio Klien</a></li>
+            <li><a href="../blog.html">Blog &amp; Panduan</a></li>
+            <li><a href="../penulis.html">Profil Penulis</a></li>
+            <li><a href="../faq.html">Tanya Jawab (FAQ)</a></li>
+            <li><a href="../kontak.html">Kontak Layanan</a></li>
           </ul>
         </div>
-        <div class="col-6 col-lg-3">
-          <h3 class="h6 text-white fw-bold mb-3">Layanan</h3>
-          <ul class="list-unstyled small mb-0 d-grid gap-2">
-            <li><a href="../souvenir-custom.html" class="text-white-50 text-decoration-none">Souvenir Custom</a></li>
-            <li><a href="../corporate.html" class="text-white-50 text-decoration-none">Corporate Gift</a></li>
-            <li><a href="../faq.html" class="text-white-50 text-decoration-none">FAQ</a></li>
-            <li><a href="../kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Pilihan Paket</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+            <li><a href="../paket/hemat.html">Paket Hemat</a></li>
+            <li><a href="../paket/reguler.html">Paket Reguler</a></li>
+            <li><a href="../paket/premium.html">Paket Premium VIP</a></li>
+            <li><a href="../paket/hampers-corporate.html">Hampers Corporate</a></li>
+            <li><a href="../paket/custom.html">Custom Request</a></li>
           </ul>
         </div>
-        <div class="col-lg-3">
-          <h3 class="h6 text-white fw-bold mb-3">Kontak Kami</h3>
-          <p class="small text-white-50 mb-2">WhatsApp: 0821-3108-7971</p>
-          <a href="https://wa.me/6282131087971" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-success rounded-pill px-3">Hubungi Sekarang</a>
+
+        <div class="col-md-6 col-lg-3">
+          <h5>Hubungi Kami</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2 mb-3">
+            <li class="d-flex align-items-start gap-2">
+              <span>📍</span>
+              <span>Jl. Band. Palmerah No. D3-35B, Cemorokandang, Kedungkandang, Kota Malang</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <span>📱</span>
+              <a href="https://wa.me/6282131087971" target="_blank" rel="noopener noreferrer">0821-3108-7971 (WhatsApp)</a>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <span>✉️</span>
+              <a href="mailto:halo@souvenirlebaran.web.id">halo@souvenirlebaran.web.id</a>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <span>⏰</span>
+              <span>Senin - Sabtu: 08.00 - 18.00 WIB</span>
+            </li>
+          </ul>
         </div>
       </div>
-      <hr class="border-secondary opacity-25">
-      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-white-50 gap-2">
-        <p class="mb-0">&copy; 2026 Souvenir Lebaran. Seluruh hak cipta dilindungi.</p>
-        <div class="d-flex gap-3">
-          <a href="../kebijakan-privasi.html" class="text-white-50 text-decoration-none">Kebijakan Privasi</a>
-          <a href="../syarat-ketentuan.html" class="text-white-50 text-decoration-none">Syarat &amp; Ketentuan</a>
+
+      <div class="lb-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 Souvenir Lebaran. Seluruh hak cipta dilindungi undang-undang.</div>
+        <div class="d-flex flex-wrap gap-3 small">
+          <a href="../penulis.html">Profil Penulis</a>
+          <span>•</span>
+          <a href="../kebijakan-privasi.html">Kebijakan Privasi</a>
+          <span>•</span>
+          <a href="../syarat-ketentuan.html">Syarat &amp; Ketentuan</a>
+          <span>•</span>
+          <a href="../sitemap.xml">Sitemap XML</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-  <script src="../assets/js/app.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/wa.js"></script>
+  <script src="../assets/js/main.js"></script>
 </body>
 
 </html>
