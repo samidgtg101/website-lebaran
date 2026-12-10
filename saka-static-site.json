@@ -1,0 +1,8 @@
+{
+  "domain": "souvenirlebaran.web.id",
+  "name": "Souvenir Lebaran",
+  "products": "paket",
+  "catalog": "paket/index.html",
+  "blog": "blog/index.html",
+  "stylesheet": "/assets/css/base.css"
+}
