@@ -7,7 +7,7 @@
   position: relative;
   background-color: #F8FAF7;
   background-image: 
-    linear-gradient(135deg, rgba(248, 250, 247, 0.88) 0%, rgba(248, 250, 247, 0.75) 52%, rgba(248, 250, 247, 0.38) 100%),
+    linear-gradient(135deg, rgba(248, 250, 247, 0.56) 0%, rgba(248, 250, 247, 0.34) 52%, rgba(248, 250, 247, 0.12) 100%),
     url('../img/hero-bg.gif');
   background-size: cover;
   background-position: center;
@@ -18,10 +18,16 @@
   max-width: 100%;
 }
 
+.lb-hero h1,
+.lb-hero .lead,
+.lb-hero .small {
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.85);
+}
+
 @media (max-width: 991.98px) {
   .lb-hero {
     background-image: 
-      linear-gradient(180deg, rgba(248, 250, 247, 0.92) 0%, rgba(248, 250, 247, 0.82) 60%, rgba(248, 250, 247, 0.55) 100%),
+      linear-gradient(180deg, rgba(248, 250, 247, 0.68) 0%, rgba(248, 250, 247, 0.45) 60%, rgba(248, 250, 247, 0.2) 100%),
       url('../img/hero-bg.gif');
     background-position: center;
   }
