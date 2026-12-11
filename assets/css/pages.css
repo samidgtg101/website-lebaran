@@ -6,7 +6,9 @@
 .lb-hero {
   position: relative;
   background-color: #F8FAF7;
-  background-image: url('../img/hero-bg.jpg');
+  background-image: 
+    linear-gradient(135deg, rgba(248, 250, 247, 0.88) 0%, rgba(248, 250, 247, 0.75) 52%, rgba(248, 250, 247, 0.38) 100%),
+    url('../img/hero-bg.gif');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -16,35 +18,12 @@
   max-width: 100%;
 }
 
-.lb-hero-bg-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.lb-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(248, 250, 247, 0.88) 0%, rgba(248, 250, 247, 0.75) 52%, rgba(248, 250, 247, 0.38) 100%);
-  z-index: 1;
-  pointer-events: none;
-}
-
 @media (max-width: 991.98px) {
-  .lb-hero::before {
-    background: linear-gradient(180deg, rgba(248, 250, 247, 0.92) 0%, rgba(248, 250, 247, 0.82) 60%, rgba(248, 250, 247, 0.55) 100%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .lb-hero-bg-video {
-    display: none;
+  .lb-hero {
+    background-image: 
+      linear-gradient(180deg, rgba(248, 250, 247, 0.92) 0%, rgba(248, 250, 247, 0.82) 60%, rgba(248, 250, 247, 0.55) 100%),
+      url('../img/hero-bg.gif');
+    background-position: center;
   }
 }
 
