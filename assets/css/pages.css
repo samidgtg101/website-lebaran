@@ -26,11 +26,13 @@
 
 @media (max-width: 991.98px) {
   .lb-hero {
+    background-color: #F8FAF7;
     background-image: 
-      linear-gradient(180deg, rgba(248, 250, 247, 0.62) 0%, rgba(248, 250, 247, 0.38) 55%, rgba(248, 250, 247, 0.16) 100%),
+      linear-gradient(180deg, rgba(248, 250, 247, 0.52) 0%, rgba(248, 250, 247, 0.32) 34%, rgba(248, 250, 247, 0.88) 54%, #F8FAF7 72%),
       url('../img/hero-bg.gif');
-    background-position: center 22%;
-    background-size: cover;
+    background-position: center top;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
   }
 }
 
