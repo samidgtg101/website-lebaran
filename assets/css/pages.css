@@ -28,7 +28,7 @@
   .lb-hero {
     background-color: #F8FAF7;
     background-image: 
-      linear-gradient(180deg, rgba(248, 250, 247, 0.52) 0%, rgba(248, 250, 247, 0.32) 34%, rgba(248, 250, 247, 0.88) 54%, #F8FAF7 72%),
+      linear-gradient(180deg, rgba(248, 250, 247, 0.54) 0%, rgba(248, 250, 247, 0.36) 28%, rgba(248, 250, 247, 0.88) 45%, #F8FAF7 54%),
       url('../img/hero-bg.gif');
     background-position: center top;
     background-size: 100% auto;
@@ -82,7 +82,7 @@
 
 @media (max-width: 575.98px) {
   .lb-hero-arch-wrap {
-    max-width: 310px;
+    max-width: 215px;
   }
 }
 
@@ -125,8 +125,10 @@
     left: 8px !important;
     right: 8px !important;
     bottom: 8px !important;
+    transform: none !important;
+    width: auto !important;
     max-width: calc(100% - 16px) !important;
-    padding: 8px 12px !important;
+    padding: 6px 10px !important;
     gap: 8px !important;
   }
   .lb-hero-float-badge .lb-usp-icon {
@@ -481,8 +483,9 @@ h1, h2, h3, h4, h5, h6, p, a, li, .card-title, .nav-link {
   .lb-hero { text-align: center; }
   .lb-hero .d-flex.flex-wrap { justify-content: center; }
   .lb-hero .btn, .lb-hero a.btn { margin-top: .25rem; }
-  .lb-hero-arch-wrap { max-width: min(100%, 340px); }
-  .lb-hero-float-badge { left: 50%; transform: translateX(-50%); bottom: 10px; width: calc(100% - 24px); max-width: 280px; justify-content: center; padding: 9px 12px; gap: 8px; font-size: .85rem; text-align: left; }
+  .lb-hero-arch-wrap { max-width: min(100%, 245px); }
+  .lb-hero-arch img { object-position: center top; }
+  .lb-hero-float-badge { left: 50%; transform: translateX(-50%); bottom: 8px; width: calc(100% - 16px); max-width: 230px; justify-content: center; padding: 7px 10px; gap: 8px; font-size: .76rem; text-align: left; }
   .lb-trust-stat-number { font-size: clamp(1.45rem, 5vw, 1.9rem); }
   .lb-filter-nav { gap: 6px; margin-bottom: 1.5rem; }
   .lb-filter-btn { padding: 8px 13px; font-size: .85rem; }
