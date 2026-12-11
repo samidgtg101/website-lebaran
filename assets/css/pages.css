@@ -746,25 +746,63 @@ h1, h2, h3, h4, h5, h6, p, a, li, .card-title, .nav-link {
 
 /* Partner / Mitra Logo Carousel */
 .lb-mitra-section {
-  background: var(--c-white);
+  position: relative;
+  background: linear-gradient(180deg, #ffffff 0%, #f4fbf7 100%);
+  border-top: 1px solid rgba(46, 125, 91, 0.08);
   border-bottom: 1px solid var(--c-mint-200);
-  padding: 28px 0 34px;
+  padding: 40px 0 46px;
+}
+
+.lb-mitra-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.lb-mitra-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: var(--r-pill);
+  background: rgba(201, 162, 63, 0.12);
+  border: 1px solid rgba(201, 162, 63, 0.35);
+  color: #8f6e1e;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.lb-mitra-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 700;
+  color: var(--c-ink);
+  margin: 0;
 }
 
 .lb-mitra-marquee {
   position: relative;
   overflow: hidden;
   width: 100%;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  padding: 10px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
 }
 
 .lb-mitra-track {
   display: flex;
   align-items: center;
-  gap: 24px;
   width: max-content;
-  animation: lb-mitra-scroll 24s linear infinite;
+  animation: lb-mitra-scroll 28s linear infinite;
+}
+
+.lb-mitra-group {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
 }
 
 .lb-mitra-marquee:hover .lb-mitra-track {
@@ -772,30 +810,55 @@ h1, h2, h3, h4, h5, h6, p, a, li, .card-title, .nav-link {
 }
 
 .lb-mitra-item {
+  position: relative;
   flex: 0 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 210px;
-  height: 92px;
-  padding: 14px 24px;
-  background: var(--c-white);
-  border: 1px solid var(--c-mint-200);
-  border-radius: var(--r-md);
-  box-shadow: var(--sh-sm);
-  transition: transform var(--t-fast), border-color var(--t-fast);
+  width: 230px;
+  height: 102px;
+  padding: 16px 26px;
+  background: #ffffff;
+  border: 1px solid rgba(46, 125, 91, 0.14);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(20, 62, 46, 0.05), 0 1px 3px rgba(20, 62, 46, 0.04);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+  overflow: hidden;
+}
+
+.lb-mitra-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(201, 162, 63, 0.55), transparent);
+  opacity: 0;
+  transition: opacity 0.28s ease;
 }
 
 .lb-mitra-item:hover {
-  transform: translateY(-2px);
-  border-color: var(--c-primary);
+  transform: translateY(-4px);
+  border-color: rgba(46, 125, 91, 0.45);
+  box-shadow: 0 14px 30px rgba(20, 62, 46, 0.1);
+}
+
+.lb-mitra-item:hover::before {
+  opacity: 1;
 }
 
 .lb-mitra-item img {
-  max-height: 58px;
+  max-height: 62px;
   max-width: 100%;
   width: auto;
   object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.28s ease;
+}
+
+.lb-mitra-item:hover img {
+  transform: scale(1.04);
 }
 
 @keyframes lb-mitra-scroll {
@@ -808,14 +871,24 @@ h1, h2, h3, h4, h5, h6, p, a, li, .card-title, .nav-link {
 }
 
 @media (max-width: 575.98px) {
+  .lb-mitra-section {
+    padding: 32px 0 36px;
+  }
+
+  .lb-mitra-group {
+    gap: 16px;
+    padding-right: 16px;
+  }
+
   .lb-mitra-item {
-    width: 170px;
-    height: 78px;
+    width: 175px;
+    height: 82px;
     padding: 12px 18px;
+    border-radius: 14px;
   }
 
   .lb-mitra-item img {
-    max-height: 48px;
+    max-height: 50px;
   }
 }
 
@@ -825,6 +898,16 @@ h1, h2, h3, h4, h5, h6, p, a, li, .card-title, .nav-link {
     flex-wrap: wrap;
     justify-content: center;
     width: 100%;
+  }
+
+  .lb-mitra-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-right: 0;
+  }
+
+  .lb-mitra-group[aria-hidden="true"] {
+    display: none;
   }
 }
 
