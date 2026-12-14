@@ -1,5 +1,10 @@
 {
-  "version": 1,
-  "products": {},
-  "articles": {}
+    "version": 1,
+    "products": {},
+    "articles": {},
+    "articleEdits": {
+        "ide-hampers-lebaran-makanan": {
+            "title": "dimas 25 Ide Hampers Lebaran Makanan yang Menarik untuk Keluarga dan Kerabat"
+        }
+    }
 }
