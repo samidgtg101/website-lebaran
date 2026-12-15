@@ -143,4 +143,27 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 7. Open all internal links in a new tab (_blank)
+  document.querySelectorAll('a[href]').forEach(link => {
+    const href = link.getAttribute('href');
+    if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('javascript:')) {
+      return;
+    }
+    if (link.hasAttribute('data-bs-toggle')) {
+      return;
+    }
+    try {
+      const url = new URL(href, window.location.href);
+      if (url.origin === window.location.origin || window.location.protocol === 'file:' && !/^https?:\/\//i.test(href)) {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+      }
+    } catch (_) {
+      if (!/^https?:\/\//i.test(href)) {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+      }
+    }
+  });
 });
